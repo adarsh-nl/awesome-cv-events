@@ -11,13 +11,12 @@ A curated, continuously updated tracker of the **top conferences and summer scho
 
 <!-- BEGIN GENERATED -->
 
-_Last generated: 27 Nov 2026. Struck-through deadlines have passed. `CV` computer vision · `ML` machine learning · `AI` artificial intelligence · `RO` robotics._
+_Last generated: 01 Dec 2026. Struck-through deadlines have passed. `CV` computer vision · `ML` machine learning · `AI` artificial intelligence · `RO` robotics._
 
 ## ⏰ Upcoming deadlines
 
 | Date | Event | Deadline | Timezone |
 |---|---|---|---|
-| Mon 30 Nov 2026 | [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/) | Notification | AoE |
 | Wed 02 Dec 2026 | [3DV 2027](https://3dvconf.github.io/2027/) | Notification | AoE |
 | Fri 04 Dec 2026 | [RSS 2027](https://roboticsconference.org/) | Abstract | AoE |
 | Wed 16 Dec 2026 | [ICLR 2027](https://iclr.cc/Conferences/2027) | Notification | AoE |
