@@ -219,6 +219,16 @@
         registration: 2026-07-17
       notes: Paid registration (no selection).
       verified_from: https://deeplearn.irdta.eu/2026/registration/
+    - year: 2027
+      url: https://deeplearn.irdta.eu/2027/
+      location: Pula, Croatia
+      start: 2027-07-26
+      end: 2027-07-30
+      timezone: null
+      deadlines:
+        registration: null
+      notes: Paid registration (no selection).
+      verified_from: https://irdta.eu/
 
 - id: cvc-ssad
   name: SSAD
@@ -317,6 +327,15 @@
         application: 2026-07-14
       notes: Rolling selection rounds; final round deadline shown.
       verified_from: https://mrs.fel.cvut.cz/summer-school-2026
+    - year: 2027
+      url: https://mrs.fel.cvut.cz/summer-school/
+      location: Prague, Czechia
+      start: null
+      end: null
+      timezone: null
+      deadlines:
+        application: null
+      verified_from: https://mrs.fel.cvut.cz/summer-school/
 
 # --- Dormant: kept for history; flip to `active` when a new edition is announced ---
 

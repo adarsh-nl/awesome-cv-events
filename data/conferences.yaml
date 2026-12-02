@@ -144,16 +144,17 @@
         notification: 2026-04-30
       verified_from: https://icml.cc/Conferences/2026/Dates
     - year: 2027
-      url: https://icml.cc/Conferences/FutureMeetings
+      url: https://icml.cc/Conferences/2027
       location: Rio de Janeiro, Brazil
-      start: null
-      end: null
-      timezone: null
+      start: 2027-07-31
+      end: 2027-08-06
+      timezone: AoE
       deadlines:
-        abstract: null
-        paper: null
-        notification: null
-      verified_from: https://icml.cc/Conferences/FutureMeetings
+        abstract: 2027-01-14
+        paper: 2027-01-22
+        notification: 2027-05-03
+      notes: First-stage rejection notifications 23 Feb 2027.
+      verified_from: https://icml.cc/Conferences/2027/Dates
 
 - id: iclr
   name: ICLR
@@ -473,10 +474,10 @@
         notification: 2026-07-09
       verified_from: https://2026.acmmm.org/site/important-dates.html
     - year: 2027
-      url: https://acmmm.org/
+      url: https://2027.acmmm.org/
       location: Hong Kong, China
-      start: null
-      end: null
+      start: 2027-11-08
+      end: 2027-11-12
       timezone: null
       deadlines:
         abstract: null
