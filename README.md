@@ -11,7 +11,7 @@ A curated, continuously updated tracker of the **top conferences and summer scho
 
 <!-- BEGIN GENERATED -->
 
-_Last generated: 05 Dec 2026. Struck-through deadlines have passed. `CV` computer vision · `ML` machine learning · `AI` artificial intelligence · `RO` robotics._
+_Last generated: 13 Dec 2026. Struck-through deadlines have passed. `CV` computer vision · `ML` machine learning · `AI` artificial intelligence · `RO` robotics._
 
 ## ⏰ Upcoming deadlines
 
@@ -37,7 +37,6 @@ _Last generated: 05 Dec 2026. Struck-through deadlines have passed. `CV` compute
 | [**ECCV 2026**](https://eccv.ecva.net/Conferences/2026) <sub>(next TBA)</sub> | `CV` | 08–12 Sep 2026 | Malmö, Sweden | ~~05 Mar 2026~~ | [home](https://eccv.ecva.net) · [source](https://eccv.ecva.net/Conferences/2026/Dates) |
 | [**CoRL 2026**](https://2026.corl.org/) <sub>(next TBA)</sub> | `RO` `ML` | 09–12 Nov 2026 | Austin, USA | ~~28 May 2026~~ | [home](https://www.corl.org/) · [source](https://www.corl.org/contributions/instruction-for-authors) |
 | [**BMVC 2026**](https://bmvc2026.bmva.org/) <sub>(next TBA)</sub> | `CV` | 23–26 Nov 2026 | Lancaster, UK | ~~29 May 2026~~ | [home](https://www.bmva.org/bmvc) · [source](https://bmvc2026.bmva.org/calls/call-for-papers/) |
-| [**NeurIPS 2026**](https://neurips.cc/Conferences/2026)<br><sub>Satellite venues in Atlanta and Paris, 9–13 Dec.</sub> | `ML` | 06–12 Dec 2026 | Sydney, Australia | ~~06 May 2026~~ | [home](https://neurips.cc) · [source](https://neurips.cc/Conferences/2026/Dates) |
 | [**ACCV 2026**](https://accv2026.org/) | `CV` | 14–18 Dec 2026 | Osaka, Japan | ~~05 Jul 2026~~ | [home](https://accv2026.org) · [source](https://accv2026.org/) |
 | [**WACV 2027**](https://wacv.thecvf.com/Conferences/2027) | `CV` | 04–08 Jan 2027 | Orlando (Disney Springs), USA | ~~26 Jun 2026~~ | [home](https://wacv.thecvf.com) · [source](https://wacv.thecvf.com/Conferences/2027/Dates) |
 | [**AAAI 2027**](https://aaai.org/conference/aaai/aaai-27/) | `AI` | 16–23 Feb 2027 | Montréal, Canada | ~~28 Jul 2026~~ | [home](https://aaai.org/conference/aaai/) · [source](https://aaai.org/conference/aaai/aaai-27/) |
@@ -81,6 +80,7 @@ _Last generated: 05 Dec 2026. Struck-through deadlines have passed. `CV` compute
 
 | Event | Dates | Location |
 |---|---|---|
+| [NeurIPS 2026](https://neurips.cc/Conferences/2026) | 06–12 Dec 2026 | Sydney, Australia |
 | [BMVC 2026](https://bmvc2026.bmva.org/) | 23–26 Nov 2026 | Lancaster, UK |
 | [ACM MM 2026](https://2026.acmmm.org/) | 10–14 Nov 2026 | Rio de Janeiro, Brazil |
 | [CoRL 2026](https://2026.corl.org/) | 09–12 Nov 2026 | Austin, USA |
