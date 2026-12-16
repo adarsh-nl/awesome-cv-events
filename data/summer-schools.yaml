@@ -199,6 +199,16 @@
       deadlines:
         application: null
       verified_from: https://deeplearningindaba.com/2026/
+    - year: 2027
+      url: https://deeplearningindaba.com/2027/
+      location: Johannesburg, South Africa
+      start: 2027-07-11
+      end: 2027-07-16
+      timezone: null
+      deadlines:
+        application: null
+      notes: At the University of the Witwatersrand. Paper/poster track open until 28 Dec; no general attendance deadline posted yet.
+      verified_from: https://deeplearningindaba.com/2027/
 
 - id: deeplearn
   name: DeepLearn

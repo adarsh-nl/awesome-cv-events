@@ -11,7 +11,7 @@ A curated, continuously updated tracker of the **top conferences and summer scho
 
 <!-- BEGIN GENERATED -->
 
-_Last generated: 13 Dec 2026. Struck-through deadlines have passed. `CV` computer vision · `ML` machine learning · `AI` artificial intelligence · `RO` robotics._
+_Last generated: 16 Dec 2026. Struck-through deadlines have passed. `CV` computer vision · `ML` machine learning · `AI` artificial intelligence · `RO` robotics._
 
 ## ⏰ Upcoming deadlines
 
@@ -33,7 +33,6 @@ _Last generated: 13 Dec 2026. Struck-through deadlines have passed. `CV` compute
 
 | Event | Area | Dates | Location | Paper deadline | Links |
 |---|---|---|---|---|---|
-| [**UAI 2026**](https://www.auai.org/uai2026/) <sub>(next TBA)</sub> | `ML` `AI` | 17–21 Aug 2026 | Amsterdam, Netherlands | ~~25 Feb 2026~~ | [home](https://www.auai.org/) · [source](https://www.auai.org/uai2026/important_dates) |
 | [**ECCV 2026**](https://eccv.ecva.net/Conferences/2026) <sub>(next TBA)</sub> | `CV` | 08–12 Sep 2026 | Malmö, Sweden | ~~05 Mar 2026~~ | [home](https://eccv.ecva.net) · [source](https://eccv.ecva.net/Conferences/2026/Dates) |
 | [**CoRL 2026**](https://2026.corl.org/) <sub>(next TBA)</sub> | `RO` `ML` | 09–12 Nov 2026 | Austin, USA | ~~28 May 2026~~ | [home](https://www.corl.org/) · [source](https://www.corl.org/contributions/instruction-for-authors) |
 | [**BMVC 2026**](https://bmvc2026.bmva.org/) <sub>(next TBA)</sub> | `CV` | 23–26 Nov 2026 | Lancaster, UK | ~~29 May 2026~~ | [home](https://www.bmva.org/bmvc) · [source](https://bmvc2026.bmva.org/calls/call-for-papers/) |
@@ -49,6 +48,7 @@ _Last generated: 13 Dec 2026. Struck-through deadlines have passed. `CV` compute
 | [**RSS 2027**](https://roboticsconference.org/)<br><sub>New two-stage review; "abstract" is the extended-abstract deadline (stage 1 decision 5 Feb 2027).</sub> | `RO` | 06–11 Jul 2027 | Athens, Greece | **16 Apr 2027** AoE | [home](https://roboticsconference.org/) · [source](https://roboticsconference.org/) |
 | [**ICML 2027**](https://icml.cc/Conferences/2027)<br><sub>First-stage rejection notifications 23 Feb 2027.</sub> | `ML` | 31 Jul – 06 Aug 2027 | Rio de Janeiro, Brazil | **22 Jan 2027** AoE | [home](https://icml.cc) · [source](https://icml.cc/Conferences/2027/Dates) |
 | [**IJCAI 2027**](https://www.ijcai.org/future_conferences)<br><sub>Second part in Hengqin, China, 15–17 Aug 2027.</sub> | `AI` | 07–13 Aug 2027 | Kyoto, Japan | TBA | [home](https://www.ijcai.org) · [source](https://www.ijcai.org/future_conferences) |
+| [**UAI 2027**](https://www.auai.org/uai2027/)<br><sub>At The Carlu. Tutorials 16 Aug, main conference 17–19 Aug, workshops 20 Aug.</sub> | `ML` `AI` | 16–20 Aug 2027 | Toronto, Canada | TBA | [home](https://www.auai.org/) · [source](https://www.auai.org/uai2027/) |
 | [**IROS 2027**](https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros/iros-past-and-future-venues/)<br><sub>Paper deadline from the IEEE RAS events calendar.</sub> | `RO` | 27 Sep – 01 Oct 2027 | Florence, Italy | **01 Mar 2027** | [home](https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros/) · [source](https://www.ieee-ras.org/event/call-for-papers-paper-submission-deadline-iros-2027-ieee-rsj-international-conference-on-intelligent-robots-and-systems-iros-27403-0/) |
 | [**MICCAI 2027**](https://conferences.miccai.org/2027/en/)<br><sub>At NZICC. Official MICCAI 2027 site says 27 Sep–1 Oct; MICCAI Society upcoming-conferences page still says 26 Sep–1 Oct.</sub> | `CV` | 27 Sep – 01 Oct 2027 | Auckland, New Zealand | TBA | [home](https://conferences.miccai.org/) · [source](https://conferences.miccai.org/2027/en/) |
 | [**ICCV 2027**](https://iccv.thecvf.com/Conferences/2027)<br><sub>At HKCEC. Dates page says 3–7 Oct (workshops 3–4, main 5–7); homepage venue section still says 2–8 Oct.</sub> | `CV` | 03–07 Oct 2027 | Hong Kong, China | TBA | [home](https://iccv.thecvf.com) · [source](https://iccv.thecvf.com/Conferences/2027/Dates) |
@@ -62,12 +62,12 @@ _Last generated: 13 Dec 2026. Struck-through deadlines have passed. `CV` compute
 | [**ICVSS 2026**](https://icvss.dmi.unict.it/icvss2026/) <sub>(next TBA)</sub> | `CV` | 05–11 Jul 2026 | Punta Sampieri (Sicily), Italy | ~~01 Apr 2026~~ | [home](https://icvss.dmi.unict.it/) · [source](https://icvss.dmi.unict.it/icvss2026/) |
 | [**LxMLS 2026**](https://lxmls.github.io/2026/index.html) <sub>(next TBA)</sub> | `ML` | 20–25 Jul 2026 | Lisbon, Portugal | ~~08 May 2026~~ | [home](https://lxmls.github.io/) · [source](https://lxmls.github.io/2026/index.html) |
 | [**EEML 2026**](https://www.eeml.eu/home) <sub>(next TBA)</sub> | `ML` | 27 Jul – 01 Aug 2026 | Cetinje, Montenegro | ~~31 Mar 2026~~ | [home](https://www.eeml.eu/) · [source](https://www.eeml.eu/application) |
-| [**Deep Learning Indaba 2026**](https://deeplearningindaba.com/2026/) <sub>(next TBA)</sub> | `ML` | 02–07 Aug 2026 | Lagos, Nigeria | TBA | [home](https://deeplearningindaba.com/) · [source](https://deeplearningindaba.com/2026/) |
 | [**ProbAI 2026**](https://probai.school/) <sub>(next TBA)</sub> | `ML` | 03–07 Aug 2026 | Vilnius, Lithuania | TBA | [home](https://probabilistic.ai/) · [source](https://probai.school/) |
 | [**VSSS 2026**](https://cmp.felk.cvut.cz/summerschool2026) <sub>(next TBA)</sub> | `CV` | 10–15 Aug 2026 | Prague, Czechia | ~~08 May 2026~~ | [home](https://cmp.felk.cvut.cz/summerschool2026) · [source](https://cmp.felk.cvut.cz/summerschool2026) |
 | [**ELLIS Munich 2026**](https://www.ellismunich.ai/summer-school/index.html) <sub>(next TBA)</sub> | `CV` `ML` | 15–18 Sep 2026 | Garching (Munich), Germany | TBA | [home](https://www.ellismunich.ai/summer-school/index.html) · [source](https://www.ellismunich.ai/summer-school/index.html) |
 | [**SSAD 2026**](https://pages.cvc.uab.es/ssadriving/) <sub>(next TBA)</sub> | `CV` | 15–18 Sep 2026 | Barcelona, Spain | ~~08 Jun 2026~~ | [home](https://pages.cvc.uab.es/ssadriving/) · [source](https://pages.cvc.uab.es/ssadriving/) |
 | [**MLSS Okinawa 2027**](https://www.oist.jp/conference/machine-learning-summer-school-2027) | `ML` | 01–12 Mar 2027 | Okinawa (OIST), Japan | ~~10 Oct 2026~~ | [home](https://mlss.cc) · [source](https://groups.oist.jp/node/43611) |
+| [**Deep Learning Indaba 2027**](https://deeplearningindaba.com/2027/)<br><sub>At the University of the Witwatersrand. Paper/poster track open until 28 Dec; no general attendance deadline posted yet.</sub> | `ML` | 11–16 Jul 2027 | Johannesburg, South Africa | TBA | [home](https://deeplearningindaba.com/) · [source](https://deeplearningindaba.com/2027/) |
 | [**BMVA CVSS 2027**](https://cvss.bmva.org/school)<br><sub>At Robert Gordon University.</sub> | `CV` | 12–16 Jul 2027 | Aberdeen, UK | TBA | [home](https://cvss.bmva.org/) · [source](https://cvss.bmva.org/school) |
 | [**DeepLearn 2027**](https://deeplearn.irdta.eu/2027/)<br><sub>Paid registration (no selection).</sub> | `ML` `CV` | 26–30 Jul 2027 | Pula, Croatia | TBA | [home](https://deeplearn.irdta.eu/) · [source](https://irdta.eu/) |
 | [**OxML 2027**](https://www.oxfordml.school/)<br><sub>Biomedical AI 10–12 Aug, Frontier AI 13–15 Aug; Foundation Models online in June.</sub> | `ML` | 10–15 Aug 2027 | Oxford, UK | TBA | [home](https://www.oxfordml.school/) · [source](https://www.oxfordml.school/2027/register) |
